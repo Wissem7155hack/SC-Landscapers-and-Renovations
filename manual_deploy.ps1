@@ -31,9 +31,13 @@ git commit -m 'deploy'
 
 Write-Host "6. Pushing to GitHub..." -ForegroundColor Cyan
 Write-Host "IMPORTANT: If asked to login, please check for a browser popup or your taskbar!" -ForegroundColor Yellow
-$repoUrl = "https://github.com/Wissem7155hack/Lujan-landscaping.git"
+# Allow overriding the target repo via environment variable DEPLOY_REPO
+$repoUrl = $env:DEPLOY_REPO
+if ([string]::IsNullOrWhiteSpace($repoUrl)) {
+    $repoUrl = "https://github.com/Wissem7155hack/SC-Landscapers-and-Renovations.git"
+}
 
-# Attempt push, if it fails, try a deeper shallow clone trick or just retry
+# Attempt push; retry once with HTTP/1.1 if the first attempt fails
 try {
     git push -f $repoUrl gh-pages
 }

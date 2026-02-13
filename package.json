@@ -1,9 +1,13 @@
 {
-  "name": "Done Right Contracting Ltd",
+  "name": "sc-landscapers-and-renovations",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://wissem7155hack.github.io/-Done-Right-Contracting/",
+  "homepage": "https://Wissem7155hack.github.io/SC-Landscapers-and-Renovations/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Wissem7155hack/SC-Landscapers-and-Renovations.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",

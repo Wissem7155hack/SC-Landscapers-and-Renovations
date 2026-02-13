@@ -1,7 +1,7 @@
 
-# -Done-Right-Contracting
+# SC Landscapers and Renovations
 
-Minimal repository for the Done Right Contracting Ltd website (Vite + React + TypeScript).
+Minimal repository for the SC Landscapers and Renovations website (Vite + React + TypeScript).
 
 ## Scripts
 
@@ -20,6 +20,6 @@ git init
 git add .
 git commit -m "first commit"
 git branch -M main
-git remote add origin https://github.com/Wissem7155hack/-Done-Right-Contracting.git
+git remote add origin https://github.com/Wissem7155hack/SC-Landscapers-and-Renovations.git
 git push -u origin main
 ```
